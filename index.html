@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ascaridíase em AR</title>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <style>
+        body { margin: 0; background-color: #111; color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; font-family: sans-serif; }
+        model-viewer { width: 100%; height: 80%; }
+        .instrucao { padding: 20px; text-align: center; }
+        #ar-button { background-color: #28a745; border: none; border-radius: 30px; color: white; padding: 15px 30px; font-size: 18px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div class="instrucao">
+        <h2>Ciclo da Ascaridíase</h2>
+        <p>Toque no botão abaixo para ver o verme na sua mesa!</p>
+    </div>
+
+    <model-viewer 
+        src="verme.glb" 
+        ar 
+        ar-modes="webxr scene-viewer quick-look" 
+        camera-controls 
+        auto-rotate 
+        shadow-intensity="1">
+        
+        <button slot="ar-button" id="ar-button">
+            ✨ VER EM REALIDADE AUMENTADA
+        </button>
+
+    </model-viewer>
+
+</body>
+</html>
